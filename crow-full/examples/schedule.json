@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "timezone": "Europe/Moscow",
+  "classes": [
+    {"id": "math-mon-1", "weekday": 1, "starts": "09:30", "ends": "10:50", "title": "Матанализ"},
+    {"id": "networks-wed-1", "weekday": 3, "starts": "12:10", "ends": "13:30", "title": "Компьютерные сети"}
+  ]
+}

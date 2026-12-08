@@ -1,0 +1,173 @@
+{
+  "version": "standalone-full-1.0",
+  "timezone": "Europe/Moscow",
+  "care": {
+    "fed_hours": 6,
+    "sleep_hungry_days": 14,
+    "xp": 5,
+    "coins": 5
+  },
+  "levels": {
+    "base_xp": 100,
+    "increment": 25,
+    "shop": 2,
+    "adventure": 3,
+    "coop": 5
+  },
+  "tasks": {
+    "xp": 20,
+    "coins": 10,
+    "daily_xp": 100,
+    "daily_coins": 50
+  },
+  "focus_minutes": 40,
+  "daily": {
+    "xp": 10,
+    "coins": 10
+  },
+  "weekly": {
+    "xp": 50,
+    "coins": 50,
+    "tickets": 1
+  },
+  "adventure": {
+    "minutes": 15,
+    "cooldown_hours": 12,
+    "base": 50,
+    "stat": 2,
+    "fed": 10,
+    "min": 20,
+    "max": 90,
+    "win_xp": 25,
+    "win_coins": 20,
+    "lose_xp": 10,
+    "lose_coins": 5
+  },
+  "gacha": {
+    "common": 70,
+    "rare": 25,
+    "epic": 5,
+    "pity": 20,
+    "rare_cost": 15,
+    "epic_cost": 50
+  },
+  "social": {
+    "timeout_seconds": 120,
+    "rating_pair_daily": 3,
+    "duel_reward_daily": 3,
+    "duel_win_coins": 5,
+    "duel_lose_coins": 2,
+    "max_level_gap": 2,
+    "coop_minutes": 15,
+    "coop_win_xp": 25,
+    "coop_win_coins": 20,
+    "coop_lose_xp": 10,
+    "coop_lose_coins": 5
+  },
+  "referrals": {
+    "weekly_limit": 5,
+    "initial_inviter_xp": 10,
+    "initial_newcomer_xp": 20,
+    "return_inviter_xp": 40,
+    "return_newcomer_xp": 60,
+    "group_owner_xp": 20,
+    "group_newcomer_xp": 30,
+    "group_added_xp": 100,
+    "groups_per_week": 1,
+    "group_participants": 3,
+    "group_window_hours": 48
+  },
+  "items": {
+    "notebook": {
+      "name": "Тетрадь",
+      "rarity": "rare",
+      "slot": "main",
+      "bonus": 5,
+      "stat": "knowledge",
+      "price": 80
+    },
+    "amulet": {
+      "name": "Талисман концентрации",
+      "rarity": "rare",
+      "slot": "accessory",
+      "bonus": 3,
+      "stat": "any",
+      "price": 120
+    },
+    "memo": {
+      "name": "Одноразовая памятка",
+      "rarity": "common",
+      "slot": "consumable",
+      "bonus": 5,
+      "stat": "any",
+      "price": 30
+    },
+    "specialist": {
+      "name": "Тетрадь специалиста",
+      "rarity": "rare",
+      "slot": "main",
+      "bonus": 7,
+      "stat": "knowledge",
+      "price": 180
+    },
+    "guide": {
+      "name": "Универсальный справочник",
+      "rarity": "epic",
+      "slot": "main",
+      "bonus": 8,
+      "stat": "any",
+      "price": 400
+    }
+  },
+  "locations": {
+    "math": {
+      "name": "Пара по матанализу",
+      "stat": "knowledge",
+      "penalty": 5
+    },
+    "library": {
+      "name": "Поиск книги в библиотеке",
+      "stat": "agility",
+      "penalty": 0
+    },
+    "week": {
+      "name": "Контрольная неделя",
+      "stat": "endurance",
+      "penalty": 10
+    }
+  },
+  "upgrades": {
+    "level": 7,
+    "max": 3,
+    "material_base": 5,
+    "coin_base": 40
+  },
+  "challenges": {
+    "level": 10,
+    "stages": [
+      {
+        "kind": "task",
+        "count": 3,
+        "name": "Завершить три задачи"
+      },
+      {
+        "kind": "focus",
+        "count": 1,
+        "name": "Завершить фокус-сессию"
+      },
+      {
+        "kind": "adventure",
+        "count": 1,
+        "name": "Пройти приключение"
+      }
+    ]
+  },
+  "clans": {
+    "max_members": 10,
+    "switch_hours": 48,
+    "daily_matches": 3,
+    "match_points": 3,
+    "level_gap": 2,
+    "invite_minutes": 10
+  }
+}
